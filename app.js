@@ -1,11 +1,11 @@
 const express = require('express');
 const app = express();
 
-app.get('/', (req, res) => {
+app.get('/derin', (req, res) => {
   res.send('Hello CI/CD World 🚀');
 });
 
-const PORT = 3000;
+const PORT = 4000;
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
